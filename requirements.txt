@@ -1,0 +1,6 @@
+langchain
+boto3
+awscli
+streamlit
+pypdf
+faiss-cpu
